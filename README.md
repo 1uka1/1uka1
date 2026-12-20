@@ -12,5 +12,5 @@
 - prof. email: luka.ajkalo2@gmail.com
 
 ## Personal
-- 3rd year HTL Kaindorf
+- 4th year HTL Kaindorf
 - Athlete🏀🌊
